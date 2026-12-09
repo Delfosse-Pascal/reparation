@@ -1,0 +1,24 @@
+# publication-github : liste blanche
+# Seuls les fichiers texte de la racine et des sous-dossiers directs sont versionnés.
+# Médias, polices, curseurs, exécutables… restent sur le disque et sur filedn.eu.
+*
+!*/
+# Profondeur : tout dossier de niveau 2 ou plus est ignoré
+/*/*/
+!.gitignore
+!*.html
+!*.htm
+!*.css
+!*.js
+!*.json
+!*.md
+!*.txt
+!*.bat
+!*.ps1
+!*.py
+!*.xml
+Thumbs.db
+desktop.ini
+# Fichiers exclus à la main (exclusions.txt)
+/AUDIT_README.md
+/important.txt
